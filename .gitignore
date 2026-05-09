@@ -1,0 +1,66 @@
+# ============================================================
+# CRITICAL: Never commit candidate evaluation reports
+# ============================================================
+# These contain identity inferences, contact strategies, salary
+# expectations — all sensitive even when based on public data.
+# See ETHICS.md.
+#
+# Anything that looks like a real candidate report:
+candidate-*.md
+profile-eval-*.md
+repo-eval-*.md
+demo-eval-*.md
+compare-*.md
+候选人画像-*.md
+候选人评估-*.md
+候选人对比-*.md
+repo评估-*.md
+Demo评估-*.md
+招聘评估/
+recruiting-eval/
+evaluations/
+
+# Raw GitHub API data dumps
+/tmp/eval-*/
+eval-*/
+*.json
+!examples/**/*.json     # Allow JSON in examples (anonymized)
+!package.json            # Standard project files
+!package-lock.json
+!tsconfig.json
+
+# ============================================================
+# Personal / private notebooks (Obsidian, Notion exports, etc.)
+# ============================================================
+*Obsidian*/
+*obsidian*/
+.obsidian/
+notes/
+private/
+drafts/
+
+# ============================================================
+# Standard ignores
+# ============================================================
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
